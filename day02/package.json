@@ -1,0 +1,22 @@
+
+{
+  "name": "120-days",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Orient579/node-120-days.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Orient579/node-120-days/issues"
+  },
+  "homepage": "https://github.com/Orient579/node-120-days#readme"
+}
